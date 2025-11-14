@@ -1,0 +1,17 @@
+# Claude Code Verzeichnis
+.claude/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# PowerShell
+*.ps1xml
+
+# Logs
+*.log
