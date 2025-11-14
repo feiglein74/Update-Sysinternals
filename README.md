@@ -48,7 +48,7 @@ Dieses Repository enthält zwei Versionen:
 ### Option 1: Von GitHub klonen (empfohlen)
 
 ```bash
-git clone https://github.com/DEIN-USERNAME/Update-Sysinternals.git
+git clone https://github.com/feiglein74/Update-Sysinternals.git
 cd Update-Sysinternals
 ```
 
