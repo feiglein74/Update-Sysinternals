@@ -2,12 +2,22 @@
 
 ## Geplante Verbesserungen
 
-### Version 2.2 (Nächste Version)
+### Version 3.0 (Aktuelle Version - 2025-11-14)
 
-- [ ] Alle Kommentare im Code auf Deutsch übersetzen
+- [x] Alle Kommentare im Code auf Deutsch übersetzen
+- [x] Git-Repository initialisieren
+- [x] Deutsche Git-Commit-Nachrichten standardisieren
+- [x] PowerShell 7+ Kompatibilität
+- [x] Workflow durch normale Funktion ersetzen
+- [x] WebDAV durch HTTPS-Downloads ersetzen
+- [x] Neues Skript Update-Sysinternals.ps1 erstellen
+- [ ] Tests auf Windows-System durchführen
+- [ ] GitHub-Repository veröffentlichen
+
+### Version 3.1 (Nächste Version)
+
 - [ ] Versionsnummer in Skript-Variable auslagern
-- [ ] Git-Repository initialisieren
-- [ ] Deutsche Git-Commit-Nachrichten standardisieren
+- [ ] Tests auf PowerShell 7.0, 7.2, 7.4 durchführen
 
 ### Zukünftige Features
 

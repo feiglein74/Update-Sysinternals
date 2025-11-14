@@ -9,10 +9,51 @@ und dieses Projekt folgt [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Geplant
 
-- Alle Code-Kommentare auf Deutsch übersetzen
-- Versionsnummer als Variable im Skript
-- Git-Repository initialisieren
-- Logging-Funktionalität
+- Logging-Funktionalität mit Zeitstempel
+- `-WhatIf` Parameter für Trockenlauf
+- Prüfsummen-Validierung nach Download
+- Konfigurationsdatei für Standard-Einstellungen
+
+## [3.0] - 2025-11-14
+
+### Hinzugefügt
+
+- **PowerShell 7+ Kompatibilität**: Vollständige Unterstützung für moderne PowerShell-Versionen
+- Neues Skript `Update-Sysinternals.ps1` als moderne Alternative
+- `ThrottleLimit`-Parameter zur Steuerung paralleler Downloads (Standard: 8)
+- HTTPS-Downloads statt WebDAV-Zugriff
+- Umfassende deutsche Dokumentation (README, CHANGELOG, TODO, CLAUDE.md)
+- Git-Repository mit Versionskontrolle
+- `.gitignore` für sauberes Repository-Management
+- Verweis auf Original-Skript von Jeff Hicks
+
+### Geändert
+
+- **BREAKING**: PowerShell Workflow durch normale Funktion ersetzt
+- **BREAKING**: WebDAV (`\\live.sysinternals.com`) durch HTTPS (`https://live.sysinternals.com`) ersetzt
+- `foreach -parallel` durch `ForEach-Object -Parallel` ersetzt (PowerShell 7 Feature)
+- Keine WebClient-Dienst-Abhängigkeit mehr erforderlich
+- HTML-Parsing für Dateiliste statt WebDAV-Verzeichniszugriff
+- Alle Code-Kommentare auf Deutsch übersetzt
+- Bessere Fehlerbehandlung mit Try-Catch-Blöcken
+- Mindestanforderung: PowerShell 7.0 (statt 4.0)
+
+### Entfernt
+
+- Abhängigkeit vom WebClient-Dienst
+- Workflow-spezifische Konstrukte (Sequence-Blöcke)
+- `$workflow:` Scope-Variablen
+
+### Verbessert
+
+- Performance durch moderne `Invoke-WebRequest` mit `-UseBasicParsing`
+- Zuverlässigkeit durch HTTPS statt WebDAV
+- Wartbarkeit durch strukturierte Funktion mit begin/process/end
+- Plattformkompatibilität (läuft überall wo PowerShell 7 verfügbar ist)
+
+### Hinweis
+
+Das Original-Skript `Update-SysinternalsWorkflow.ps1` (v2.1) bleibt für Kompatibilität mit PowerShell 5.1 erhalten.
 
 ## [2.1] - 2016-02-15
 
